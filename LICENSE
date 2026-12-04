@@ -1,0 +1,20 @@
+Iroha LSP server 
+Copyright (c) 2026 pushfq, anakatt, and contributors
+
+The database is licensed under the Creative Commons Attribution 4.0
+International Public License (CC BY 4.0); the full text is in
+LICENSES/CC-BY-4.0.txt. The database is every .isa file, README.md, and the
+data the tools compile from them.
+
+The tools, everything under tools/, are licensed under the Apache License,
+Version 2.0; the full text is in LICENSES/Apache-2.0.txt.
+
+Anyone who shares the database, or material adapted from it (including the tables
+generated from it and built into another program), must credit
+"pushfq, anakatt, and contributors", keep this copyright notice, link to the
+licence, and say whether they made changes (CC BY 4.0, section 3).
+Redistributions of the tools must keep the NOTICE file (Apache License 2.0,
+section 4(d)).
+
+Neither licence grants rights in trademarks, including the project's name
+(CC BY 4.0, section 2(b)(2); Apache License 2.0, section 6).
